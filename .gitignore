@@ -1,0 +1,20 @@
+# Virtual Environment
+.venv/
+
+# Environment Variables
+.env
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# VS Code / IBM Bob
+.vscode/
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Uploaded Files
+data/resumes/*
+data/job_descriptions/*
